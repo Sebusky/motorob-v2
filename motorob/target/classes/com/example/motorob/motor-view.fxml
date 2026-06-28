@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="10"
+      alignment="CENTER"
+      xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.motorob.MotorController">
+
+    <Label text="Calculator Putere Motor"/>
+
+    <TextField fx:id="campTensiune"
+               promptText="Tensiune (V)"/>
+
+    <TextField fx:id="campCurent"
+               promptText="Curent (A)"/>
+
+    <TextField fx:id="campEficienta"
+               promptText="Eficienta (%)"/>
+
+    <Button text="Calculeaza"
+            onAction="#calculeaza"/>
+
+    <Label fx:id="rezultatElectric"/>
+
+    <Label fx:id="rezultatMecanic"/>
+
+</VBox>

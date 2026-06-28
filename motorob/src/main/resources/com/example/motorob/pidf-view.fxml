@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.Circle?>
+
+<?import javafx.scene.shape.Line?>
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.motorob.PidfController">
+
+    <left>
+
+        <VBox spacing="10" alignment="CENTER" prefWidth="250">
+
+            <Label text="Simulator PIDF"/>
+
+            <TextField fx:id="campPozitieDorita"
+                       promptText="Poziție dorită"/>
+
+            <TextField fx:id="campP"
+                       promptText="Coeficient P"/>
+
+            <TextField fx:id="campI"
+                       promptText="Coeficient I"/>
+
+            <TextField fx:id="campD"
+                       promptText="Coeficient D"/>
+
+            <TextField fx:id="campF"
+                       promptText="Coeficient F"/>
+
+            <Button text="Simulează"
+                    onAction="#simuleaza"/>
+
+            <Label fx:id="rezultatPutere"/>
+
+            <Label fx:id="rezultatPozitie"/>
+
+        </VBox>
+
+    </left>
+
+    <center>
+
+        <Pane prefWidth="800" prefHeight="400">
+
+            <Line startX="30"
+                  startY="200"
+                  endX="730"
+                  endY="200"/>
+
+            <Label layoutX="20"
+                   layoutY="210"
+                   text="0"/>
+
+            <Label layoutX="700"
+                   layoutY="210"
+                   text="Țintă"/>
+
+            <Circle fx:id="motor"
+                    centerX="30"
+                    centerY="200"
+                    radius="12"/>
+
+        </Pane>
+
+    </center>
+
+</BorderPane>

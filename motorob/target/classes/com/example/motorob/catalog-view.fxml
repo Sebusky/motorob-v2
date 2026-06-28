@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane
+        xmlns="http://javafx.com/javafx/21"
+        xmlns:fx="http://javafx.com/fxml/1"
+        fx:controller="com.example.motorob.CatalogController">
+
+    <left>
+
+        <ListView fx:id="listaMotoare"
+                  prefWidth="250"/>
+
+    </left>
+
+    <center>
+
+        <VBox spacing="10"
+              alignment="CENTER">
+
+            <Label text="Detalii Componentă"/>
+
+            <Label text="Nume:"/>
+            <Label fx:id="numeLabel"/>
+
+            <Label text="Tensiune:"/>
+            <Label fx:id="tensiuneLabel"/>
+
+            <Label text="RPM:"/>
+            <Label fx:id="rpmLabel"/>
+
+            <Label text="Cuplu:"/>
+            <Label fx:id="cupluLabel"/>
+
+            <Label text="Tip:"/>
+            <Label fx:id="tipLabel"/>
+
+            <Label text="Putere estimată:"/>
+            <Label fx:id="putereLabel"/>
+
+            <Label text="Utilizare FTC:"/>
+            <Label fx:id="utilizareLabel"/>
+
+            <ImageView fx:id="roataImage"
+                       fitWidth="120"
+                       fitHeight="120"
+                       preserveRatio="true"/>
+
+        </VBox>
+
+    </center>
+
+</BorderPane>
